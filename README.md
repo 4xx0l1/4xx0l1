@@ -1,5 +1,3 @@
-<h1 Align=center>Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Matteo Azzoli</h1>
-<h3 Align=center>I'm a High School Student of CS at the Institute Jean Monnet, Mariano Comense (CO), Italy</h3>
 <div Align=center>
   <h1>Languages:</h1>
   
