@@ -25,7 +25,7 @@
   ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) 
   ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white)
   <br>
-  ![CodeWars](https://www.codewars.com/users/teo.azz/badges/large)
+  ![CodeWars](https://www.codewars.com/users/4xx0l1/badges/large)
   
   ## Stats:
   ![](https://github-readme-stats.shion.dev/api?username=4xx0l1&theme=dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
