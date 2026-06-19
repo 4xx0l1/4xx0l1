@@ -28,7 +28,6 @@
   ![CodeWars](https://www.codewars.com/users/4xx0l1/badges/large)
   
   ## Stats:
-  ![](https://github-readme-stats.shion.dev/api?username=4xx0l1&theme=dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
   ![](https://streak-stats.demolab.com/?user=4xx0l1&theme=dark&hide_border=true)<br/>
   ![](https://github-readme-stats.shion.dev/api/top-langs/?username=4xx0l1&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
 </div>
