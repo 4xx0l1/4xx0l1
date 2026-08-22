@@ -25,7 +25,7 @@
   ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) 
   ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white)
   <br>
-  ![CodeWars](https://www.codewars.com/users/4xx0l1/badges/large)
+  ![CodeWars](https://www.codewars.com/users/4xx0l1/badges/micro)
   
   ## Stats:
   ![](https://streak-stats.demolab.com/?user=4xx0l1&theme=dark&hide_border=true)<br/>
